@@ -1,26 +1,18 @@
 {
-  "active": true,
-  "active_details": {
-    "09aa1eed87bf2f09": {
-      "category": "1",
-      "date_raw": "2026/11/30 12:36",
-      "text": "午後０時８分ごろアリューシャン列島で地震　震源の近くで津波発生の可能性(12:36)　日本への津波の影響については気象庁が調査中　震源はアリューシャン列島(12:36)　マグニチュード７．５(12:36)"
-    }
-  },
-  "active_events": {
-    "09aa1eed87bf2f09": "9bc44aad41dbf79a"
-  },
-  "change_count": 134,
-  "etag": "\"07c6c4fd5dd15b23d8b4f502af7769f8\"",
-  "flag": "1",
-  "last_change_utc": "2026-11-30T03:42:39Z",
-  "last_modified": "Mon, 30 Nov 2026 03:37:14 GMT",
+  "active": false,
+  "active_details": {},
+  "active_events": {},
+  "change_count": 135,
+  "etag": "\"854f11a1b20314da7a5610b1dffea689\"",
+  "flag": "0",
+  "last_change_utc": "2026-11-30T14:31:00Z",
+  "last_modified": "Mon, 30 Nov 2026 13:31:16 GMT",
   "last_poll_utc": "2026-09-09T01:15:32Z",
-  "last_sha256": "b7b4aa9bff087332a0c47e4f458c51654f81853d99413bc7a9f529ac6bd3c349",
+  "last_sha256": "e27e4ee5672f9534cf975b6f933c54936bf58dd3badac9b90f6bfc6fac7c3611",
   "last_success_utc": "2026-09-09T01:15:32Z",
   "poll_count": 1,
-  "pub_date_raw": "Mon, 30 Nov 2026 12:36:56 +0900",
-  "pub_date_utc": "2026-11-30T03:36:56Z",
+  "pub_date_raw": "Mon, 30 Nov 2026 22:31:00 +0900",
+  "pub_date_utc": "2026-11-30T13:31:00Z",
   "recent_revisions": [
     "30951be32088b1ee",
     "ada778347e742f40",
@@ -39,7 +31,7 @@
     "dccf58df231bcd9c",
     "9bc44aad41dbf79a"
   ],
-  "report_count": 1,
+  "report_count": 0,
   "source_url": "https://api.web.nhk/sokuho/news/sokuho_news.xml",
   "state_version": 1
 }
