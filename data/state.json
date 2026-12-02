@@ -1,26 +1,18 @@
 {
-  "active": true,
-  "active_details": {
-    "cb58f642094c2172": {
-      "category": "1",
-      "date_raw": "2026/12/02 08:25",
-      "text": "米著名投資家　ウォーレン・バフェット氏が死去　“投資の神様”としても知られる　９６歳(08:25)"
-    }
-  },
-  "active_events": {
-    "cb58f642094c2172": "2249ecbe581ac39a"
-  },
-  "change_count": 137,
-  "etag": "\"344a18b22fc95e773ef5e20cb8b11b2c\"",
-  "flag": "1",
-  "last_change_utc": "2026-12-01T23:29:48Z",
-  "last_modified": "Tue, 01 Dec 2026 23:25:40 GMT",
+  "active": false,
+  "active_details": {},
+  "active_events": {},
+  "change_count": 138,
+  "etag": "\"f9ddab39d68ba4c26314f0b4b339307e\"",
+  "flag": "0",
+  "last_change_utc": "2026-12-02T18:25:30Z",
+  "last_modified": "Wed, 02 Dec 2026 05:27:17 GMT",
   "last_poll_utc": "2026-09-09T01:15:32Z",
-  "last_sha256": "d75ea53486015e42c48e049b5ccd2b44fd38e491cd1eda5b63f3b2ad623b39c6",
+  "last_sha256": "30982de0f9b3965dd6ac18d398b1b1d0c95e47da2c3303a193d21ad7a59f7b64",
   "last_success_utc": "2026-09-09T01:15:32Z",
   "poll_count": 1,
-  "pub_date_raw": "Wed, 02 Dec 2026 08:25:20 +0900",
-  "pub_date_utc": "2026-12-01T23:25:20Z",
+  "pub_date_raw": "Wed, 02 Dec 2026 14:27:00 +0900",
+  "pub_date_utc": "2026-12-02T05:27:00Z",
   "recent_revisions": [
     "30951be32088b1ee",
     "ada778347e742f40",
@@ -40,7 +32,7 @@
     "9bc44aad41dbf79a",
     "2249ecbe581ac39a"
   ],
-  "report_count": 1,
+  "report_count": 0,
   "source_url": "https://api.web.nhk/sokuho/news/sokuho_news.xml",
   "state_version": 1
 }
