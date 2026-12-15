@@ -1,18 +1,26 @@
 {
-  "active": false,
-  "active_details": {},
-  "active_events": {},
-  "change_count": 152,
-  "etag": "\"01f118ea37d3c62d5a377131f9bd1643\"",
-  "flag": "0",
-  "last_change_utc": "2026-12-14T10:43:55Z",
-  "last_modified": "Mon, 14 Dec 2026 07:11:16 GMT",
+  "active": true,
+  "active_details": {
+    "8df317f8f482d437": {
+      "category": "1",
+      "date_raw": "2026/12/15 16:50",
+      "text": "「タイムズカー」のパーク２４　西川社長辞任へ　運転免許証画像などの情報漏えいで引責(16:50)"
+    }
+  },
+  "active_events": {
+    "8df317f8f482d437": "c83b4b17a38a2173"
+  },
+  "change_count": 153,
+  "etag": "\"61a35b7af8bba603e4452d7e7bb3d196\"",
+  "flag": "1",
+  "last_change_utc": "2026-12-15T07:59:58Z",
+  "last_modified": "Tue, 15 Dec 2026 07:50:39 GMT",
   "last_poll_utc": "2026-09-09T01:15:32Z",
-  "last_sha256": "ea50bd6f9ce1f5e03e76b18da9e6a0e9e81e4aca4caf4c8bf07e889c74e68314",
+  "last_sha256": "ebb8a51f674a6ee48ae08f72f7dce5866da331a0a758398ab3047c455baa6727",
   "last_success_utc": "2026-09-09T01:15:32Z",
   "poll_count": 1,
-  "pub_date_raw": "Mon, 14 Dec 2026 16:11:00 +0900",
-  "pub_date_utc": "2026-12-14T07:11:00Z",
+  "pub_date_raw": "Tue, 15 Dec 2026 16:50:20 +0900",
+  "pub_date_utc": "2026-12-15T07:50:20Z",
   "recent_revisions": [
     "30951be32088b1ee",
     "ada778347e742f40",
@@ -30,9 +38,10 @@
     "d1393b11d5c441fc",
     "dccf58df231bcd9c",
     "9bc44aad41dbf79a",
-    "2249ecbe581ac39a"
+    "2249ecbe581ac39a",
+    "c83b4b17a38a2173"
   ],
-  "report_count": 0,
+  "report_count": 1,
   "source_url": "https://api.web.nhk/sokuho/news/sokuho_news.xml",
   "state_version": 1
 }
