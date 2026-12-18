@@ -1,18 +1,38 @@
 {
-  "active": false,
-  "active_details": {},
-  "active_events": {},
-  "change_count": 158,
-  "etag": "\"10a13bf720397bef11aecaadf6c998f4\"",
-  "flag": "0",
-  "last_change_utc": "2026-12-18T08:41:23Z",
-  "last_modified": "Fri, 18 Dec 2026 07:47:16 GMT",
+  "active": true,
+  "active_details": {
+    "5a3496bc9e44e595": {
+      "category": "1",
+      "date_raw": "2026/12/19 00:18",
+      "text": "北海道・三陸沖後発地震注意情報を発表　１週間程度はふだんより巨大地震に注意(00:18)　避難場所の確認や非常持出品の準備など　地震への備えを　気象庁・防災庁(00:18)"
+    },
+    "8f4036d6f3386a09": {
+      "category": "1",
+      "date_raw": "2026/12/19 00:13",
+      "text": "北海道・三陸沖後発地震注意情報　発表へ　気象庁・防災庁(00:13)"
+    },
+    "bd9666fa9cec84cf": {
+      "category": "1",
+      "date_raw": "2026/12/19 00:15",
+      "text": "北海道・三陸沖後発地震注意情報を発表　１週間程度はふだんより巨大地震に注意(00:15)　避難場所の確認や非常持出品の準備など　地震への備えを　内閣府・気象庁(00:15)"
+    }
+  },
+  "active_events": {
+    "5a3496bc9e44e595": "d37ed976b4a8787f",
+    "8f4036d6f3386a09": "fd4792f85e971b02",
+    "bd9666fa9cec84cf": "1b34481f4b9bd2df"
+  },
+  "change_count": 159,
+  "etag": "\"2f5bb5caced12cee554f801eb16fad5a\"",
+  "flag": "1",
+  "last_change_utc": "2026-12-18T15:21:20Z",
+  "last_modified": "Fri, 18 Dec 2026 15:19:07 GMT",
   "last_poll_utc": "2026-09-09T01:15:32Z",
-  "last_sha256": "400dfa1adb4839f96ec4b0a7c620979ae08cfe8d9cc840a9036a073f19950646",
+  "last_sha256": "25fab00c93dec8fe1045e749095067ce69e571e489b920fa823f075b57e910c2",
   "last_success_utc": "2026-09-09T01:15:32Z",
   "poll_count": 1,
-  "pub_date_raw": "Fri, 18 Dec 2026 16:47:00 +0900",
-  "pub_date_utc": "2026-12-18T07:47:00Z",
+  "pub_date_raw": "Sat, 19 Dec 2026 00:18:50 +0900",
+  "pub_date_utc": "2026-12-18T15:18:50Z",
   "recent_revisions": [
     "30951be32088b1ee",
     "ada778347e742f40",
@@ -31,9 +51,12 @@
     "dccf58df231bcd9c",
     "9bc44aad41dbf79a",
     "2249ecbe581ac39a",
-    "c83b4b17a38a2173"
+    "c83b4b17a38a2173",
+    "d37ed976b4a8787f",
+    "1b34481f4b9bd2df",
+    "fd4792f85e971b02"
   ],
-  "report_count": 0,
+  "report_count": 3,
   "source_url": "https://api.web.nhk/sokuho/news/sokuho_news.xml",
   "state_version": 1
 }
