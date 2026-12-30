@@ -1,26 +1,18 @@
 {
-  "active": true,
-  "active_details": {
-    "20d6b2d2f66a8669": {
-      "category": "2",
-      "date_raw": "2026/12/30 15:38",
-      "text": "■震度３■根室南部(15:38)"
-    }
-  },
-  "active_events": {
-    "20d6b2d2f66a8669": "3a5728c6ce90d047"
-  },
-  "change_count": 179,
-  "etag": "\"0d46bb9e533b3f47a228e2fff0da24fd\"",
-  "flag": "1",
-  "last_change_utc": "2026-12-30T06:57:10Z",
-  "last_modified": "Wed, 30 Dec 2026 06:42:20 GMT",
+  "active": false,
+  "active_details": {},
+  "active_events": {},
+  "change_count": 180,
+  "etag": "\"c1ddfc57c583047827b3eb48d8657121\"",
+  "flag": "0",
+  "last_change_utc": "2026-12-30T14:54:42Z",
+  "last_modified": "Wed, 30 Dec 2026 06:58:18 GMT",
   "last_poll_utc": "2026-09-09T01:15:32Z",
-  "last_sha256": "a424e752d856032fa93b388f486bc9717dfa4ae63acd1b15920c3ea5713defbd",
+  "last_sha256": "ce5c9af4b85231a4bfe48ab2d80c00cf9aea6ca8b806841f0a77dcf3d1955f1d",
   "last_success_utc": "2026-09-09T01:15:32Z",
   "poll_count": 1,
-  "pub_date_raw": "Wed, 30 Dec 2026 15:42:01 +0900",
-  "pub_date_utc": "2026-12-30T06:42:01Z",
+  "pub_date_raw": "Wed, 30 Dec 2026 15:58:00 +0900",
+  "pub_date_utc": "2026-12-30T06:58:00Z",
   "recent_revisions": [
     "30951be32088b1ee",
     "ada778347e742f40",
@@ -45,7 +37,7 @@
     "fd4792f85e971b02",
     "3a5728c6ce90d047"
   ],
-  "report_count": 1,
+  "report_count": 0,
   "source_url": "https://api.web.nhk/sokuho/news/sokuho_news.xml",
   "state_version": 1
 }
